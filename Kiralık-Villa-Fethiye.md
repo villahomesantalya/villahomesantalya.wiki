@@ -1,0 +1,9 @@
+Yaz sezonun başlaması ile siz de geç kalmadan <a href="http://www.villahomesantalya.com/tr/">Kiralık villa</a> ayırtmalısınız. Kiralık villalar için erken rezervasyon avantajlarının sunulması nedeniyle sezon başlamadan yüzde yüz doluluk oranına ulaşabilmektedir. Bu yüzden tatil planınız hazırsa derhal hayata geçirmek için adım atmalısınız.
+
+Sizin bu tatildeki planınız Fethiye’de villa kiralamak ise doğru adrestesiniz. Firmamız Fethiye’deki tüm kiralık villalara hakimdir. Sizin kriterinize en uygun seçimleri sunarak en avantajlı tatili yapmanızı sağlıyoruz. Sizin tek yapmanız gereken bir villada aradığınız özelliklerin ne olduğunu belirtmektedir.
+
+Villa Seçenekleri
+
+<a href="http://www.villahomesantalya.com/tr/">Fethiye kiralık villa</a> seçenekleri oldukça zengindir. Bir tatil beldesi olduğu için tatilcilere oldukça fazla alternatif sunulur. Öncelikle balayı, aile ya da arkadaş olarak mı tatil yapacağınız belliyse kaç kişilik bir villa aradığınızı söylemelisiniz. Diğer bir önemli husus ise denize olan mesafedir. Deniz kıyısında ya da denize vesayet ile ulaşılan mesafelerde villalar mevcuttur. Sizin tercihinize göre uygun olan villalar ayrılacaktır. Eğer mutfağı kullanacak ve yemek hazırlayacaksanız marketin yakınlığı önemlidir. Dışarıdan hazır yemek tercih edecekseniz merkezi yerlerin ya da restoranların mesafesine bakılmalıdır. İşte tüm bu araştırmayı sizin için yapıyor ve seçeneklerle karşınıza çıkıyoruz.
+
+<a href="http://www.villahomesantalya.com/tr/">Kiralık villa fethiye</a> fiyatları arasında bütçenize en elverişli olanları belirliyoruz. Böylece tatil masraflarını azaltmanıza katkı sunuyoruz. Dilerseniz de en lüks ve konforlu villalar ile zirvede bir tatil keyfi sunuyoruz.
